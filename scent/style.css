@@ -8,7 +8,7 @@
 .navbar {
     width: 100%;
     height: 70px;
-    background-color: rgb(244, 241, 238);
+    background-color: rgb(227, 173, 119);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -16,7 +16,7 @@
     padding-right: 50px;
 }
 .logo{
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     color: rgb(33, 3, 3);
     font-size: 30px;
 }
@@ -32,69 +32,57 @@
 .nav a:hover{
     color: bisque;
 }
-.hero1,h5{
-    padding:30px;
-    color: rgb(172, 133, 41);
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: larger;
+.her{
+    text-align: center;
+    color: rgb(158, 114, 75);
 }
-.hero2{
-    padding:50px;
-    margin-top: -60px;
-    font-size: larger;
-    
-}
-.hero2 p{
-    text-align: left;
-
-}
-.heroimg{
-    padding: 130px;
-    margin-top: -40px;
-}
-.hero-image {
-    width: 45%;
-    position: absolute;
-    right: 50px;
-    top: 100px;
-}
-
-.hero-image img {
+.hero img {
     width: 100%;
-    height: 400px;
+    height: 100vh;
     object-fit: cover;
 }
-
-.about h1{
-    text-align: center;
-    color: black;
-}
-.about h3,p{
-    text-align: center;
-    color: rgb(17, 15, 1);
-}
-.aboutimg{
-    width: 100%;
+.about {
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
-}
-.aboutimg img {
-    width: 60%;
-    height: 450px;
-    object-fit: cover;
-}
-.products h1{
-    text-align: center;
-    margin-bottom: auto;
+    padding: 50px;
+    background-color: rgb(234, 184, 118);
     margin-top: 20px;
+    gap: 30px;
+}
+.about-img {
+    width: 45%;
+}
+.about-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.about-content {
+    width: 45%;
+}
+.about-content h1 {
+    font-size: 40px;
+    text-align: center;
+    color: rgb(42, 25, 2);
+}
+.about-content p {
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 20px;
+    color: rgb(29, 33, 29);
+}
+.products{
+    text-align: center;
 }
 .card {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 20px;
-    background-color: rgb(245, 245, 243);
+    background-color:rgba(254, 253, 252, 0.877);
+    padding: 20px;
 }
 .card h2,
 .card p {
@@ -104,7 +92,7 @@
 .card1, .card2, .card3,
 .card4, .card5, .card6 {
     width: 30%;
-    background-color: rgb(202, 177, 150);
+    background-color:rgb(240, 209, 163);
     padding: 15px;
     border-radius: 10px;
     margin-bottom: 15px;
@@ -120,10 +108,8 @@
     border-radius: 8px;
 }
 .card button {
-    margin-left: auto;
-    margin-right: auto;
-    background-color: rgb(209, 165, 62);
-    color: black;
+    background-color: rgb(23, 13, 1);
+    color: white;
     padding: 10px 25px;
     border: none;
     border-radius: 5px;
@@ -134,9 +120,8 @@
     margin-top: 15px;
 }
 .card button:hover {
-    background-color: rgb(103, 41, 103);
+    background-color: rgb(241, 125, 10);
 }
-
 .reviews {
     padding: 50px;
     text-align: center;
@@ -158,7 +143,7 @@
 .review-card {
     width: 30%;
     padding: 25px;
-    background-color: rgb(223, 206, 177);
+    background-color: rgb(212, 211, 209);
     border-radius: 8px;
 }
 
@@ -168,7 +153,7 @@
 }
 
 .review-card p {
-    color: #d68e6d;
+    color: #c04207;
     line-height: 1.5;
 }
 .contact {
@@ -180,21 +165,18 @@
     width: 500px;
     margin: auto;
     padding: 30px;
-    background-color: rgb(209, 155, 75);
+    background-color: rgb(227, 207, 175);
 }
 
 .contact label {
     display: block;
     margin: 15px;
+    text-align: left;
 }
 
 .contact input {
     width: 90%;
     padding: 12px;
-}
-
-.contact input[type="radio"] {
-    width: auto;
 }
 
 .contact button {
@@ -203,51 +185,48 @@
     color: white;
 }
 .footer {
-    background-color: #d7a069;
-    padding: 40px;
+    background-color: rgb(219, 172, 141);
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
+    padding: 30px;
     flex-wrap: wrap;
 }
 .footer-left {
-    width: 30%;
-    text-align: left;
+    width: 19%;
+    line-height: 30px;
+    color: black;
 }
-
+.footer-left p {
+    color: rgb(28, 15, 2);
+}
 .footer-links {
-    width: 30%;
-    text-align: left;
-}
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: black;
 
-.footer-right {
-    width: 30%;
-    text-align: left;
 }
-
-.footer h2,
-.footer h3 {
-    color: rgb(7, 1, 1);
-    margin-bottom: 15px;
-}
-
-.footer p {
-    color: rgb(57, 69, 6);
-    text-align: left;
-    margin-top: 10px;
-}
-
 .footer-links a {
-    display: block;
-    color: rgb(23, 7, 7);
+    color: rgb(30, 25, 9);
     text-decoration: none;
-    margin-bottom: 10px;
 }
-
+.footer-links a:hover {
+    color: rgb(26, 7, 7);
+}
+.footer-right {
+    width: 20%;
+    color: rgb(21, 3, 3);
+}
+.footer-right p {
+    margin: 10px;
+    color: rgb(23, 16, 7);
+}
 .copyright {
     width: 100%;
-    text-align: center !important;
-    color: rgb(4, 1, 1);
-    margin-top: 30px;
+    text-align: center;
+    margin-top: 25px;
+    color: rgb(12, 5, 1);
 }
 /* Mobile Responsive */
 @media screen and (max-width: 768px) {
